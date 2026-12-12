@@ -1,0 +1,7 @@
+name: HYW
+version: '${project.version}'
+main: com.says.hyw.HYWPlugin
+api-version: '1.13'
+folia-supported: true
+description: 开服后随机下载游戏启动器，完成后正常关服
+author: Says
